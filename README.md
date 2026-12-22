@@ -16,7 +16,7 @@ With 16+ years of software and systems engineering experience, I design and auto
 • aws-github-actions-oidc-bootstrap – Passwordless AWS deployments using GitHub OIDC, least-privilege IAM roles, reusable workflows, and automated security checks (fmt, validate, tfsec).
 • aws-ecs-container-platform-iac – Production-ready container platform on AWS ECS Fargate behind an ALB with private RDS PostgreSQL, Secrets Manager, and CloudWatch observability.
 
-🎯 Certifications & Current Milestones (2026 – 2027)
+🎯 Certifications & Current Milestones (2027)
 
 • 🔄 AWS Certified Solutions Architect – Associate (SAA-C03) (in preparation)
 • 🔄 HashiCorp Certified: Terraform Associate (in preparation)
